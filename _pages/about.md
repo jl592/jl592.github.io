@@ -48,6 +48,8 @@ Reach me at: [jingeliu@cityu.edu.hk](mailto:jingeliu@cityu.edu.hk)
 "[Information Selection and Media Bias: A Theory of Sentiment Analysis](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5005665)" (July 2026)
 (formerly titled "Content Bias and Information Compression")
 
+"[Defensive Security Design under Poaching Pressure](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7804419)" (December 2026) with Feifan Zhang
+
 "Investor Inattention, Information, and Firm Investment" (November 2021, available upon request) (New draft coming soon)
 
 <br> 
@@ -56,8 +58,6 @@ Reach me at: [jingeliu@cityu.edu.hk](mailto:jingeliu@cityu.edu.hk)
     <h2 class="post-title">Work in progress</h2>
     <p class="desc"> </p>
   </header>
-
-"Turning The Tables: Security Design Under Alternating Bargaining Power" with Feifan Zhang
 
 "An Anatomy of Financial News Sentiment: Theory and Evidence" with Hao Pang
 
